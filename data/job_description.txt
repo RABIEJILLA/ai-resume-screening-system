@@ -1,0 +1,8 @@
+We are hiring a Backend Python Developer with experience in:
+- Python
+- Django or FastAPI
+- REST API development
+- PostgreSQL
+- Docker
+- Git
+- 2+ years of experience

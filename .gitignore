@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+resume_db.sqlite
+faiss_index.bin
+faiss_meta.pkl
+data/resumes/
