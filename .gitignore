@@ -5,3 +5,4 @@ resume_db.sqlite
 faiss_index.bin
 faiss_meta.pkl
 data/resumes/
+.env

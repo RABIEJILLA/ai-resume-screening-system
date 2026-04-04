@@ -1,16 +1,12 @@
 # AI Resume Screening System
 
-An AI-powered resume screening application that ranks candidates based on semantic similarity and skill matching.
-
-The system processes job descriptions and resumes, converts them into vector embeddings, and evaluates candidates using a hybrid scoring approach.
+An AI-powered resume screening system that ranks candidates using semantic similarity, NLP-based skill extraction, and vector search.
 
 ---
 
 ## Overview
 
-This project demonstrates how modern NLP and vector search techniques can be used to automate resume screening.
-
-It combines semantic understanding with structured skill matching to produce more relevant candidate rankings compared to traditional keyword-based systems.
+This system automates candidate screening by analyzing resumes against a job description. It uses embeddings to capture semantic meaning and combines it with skill matching for accurate ranking.
 
 ---
 
@@ -18,28 +14,40 @@ It combines semantic understanding with structured skill matching to produce mor
 
 - Resume parsing from PDF files  
 - Semantic similarity using embeddings  
-- Skill extraction from text  
+- Skill extraction using NLP  
 - Hybrid ranking (semantic similarity + skill overlap)  
 - Fast vector search using FAISS  
-- Interactive web interface using Streamlit  
-- SQLite database for storing candidate results  
+- Interactive dashboard (Streamlit)  
+- Backend API using FastAPI  
+- SQLite database for storing results  
 - Daily resume processing limit  
 
 ---
 
-## How It Works
+## Architecture
 
-1. Job description and resumes are converted into vector embeddings  
-2. Cosine similarity is used to measure semantic relevance  
-3. Skills are extracted and compared between job description and resumes  
-4. Final score is calculated using:Final Score = 0.7 × Semantic Similarity + 0.3 × Skill Overlap
-5. Candidates are ranked and displayed in the dashboard  
+Job Description + Resumes  
+↓  
+Text Extraction  
+↓  
+Skill Extraction (NLP)  
+↓  
+Embedding Generation  
+↓  
+Semantic Similarity  
+↓  
+Hybrid Scoring  
+↓  
+Vector Search (FAISS)  
+↓  
+Results Display (Frontend)
 
 ---
 
 ## Tech Stack
 
 - Python  
+- FastAPI  
 - Streamlit  
 - FAISS  
 - Sentence Transformers  
@@ -50,33 +58,110 @@ It combines semantic understanding with structured skill matching to produce mor
 
 ## Installation
 
-Clone the repository:git clone https://github.com/YOUR_USERNAME/ai-resume-screening-system.git
+Clone the repository:
+# AI Resume Screening System
+
+An AI-powered resume screening system that ranks candidates using semantic similarity, NLP-based skill extraction, and vector search.
+
+---
+
+## Overview
+
+This system automates candidate screening by analyzing resumes against a job description. It uses embeddings to capture semantic meaning and combines it with skill matching for accurate ranking.
+
+---
+
+## Features
+
+- Resume parsing from PDF files  
+- Semantic similarity using embeddings  
+- Skill extraction using NLP  
+- Hybrid ranking (semantic similarity + skill overlap)  
+- Fast vector search using FAISS  
+- Interactive dashboard (Streamlit)  
+- Backend API using FastAPI  
+- SQLite database for storing results  
+- Daily resume processing limit  
+
+---
+
+## Architecture
+
+Job Description + Resumes  
+↓  
+Text Extraction  
+↓  
+Skill Extraction (NLP)  
+↓  
+Embedding Generation  
+↓  
+Semantic Similarity  
+↓  
+Hybrid Scoring  
+↓  
+Vector Search (FAISS)  
+↓  
+Results Display (Frontend)
+
+---
+
+## Tech Stack
+
+- Python  
+- FastAPI  
+- Streamlit  
+- FAISS  
+- Sentence Transformers  
+- spaCy  
+- SQLite  
+
+---
+
+## Installation
+
+Clone the repository:
+git clone https://github.com/Rabie69/ai-resume-screening-system.git
 
 cd ai-resume-screening-system
+git clone https://github.com/Rabie69/ai-resume-screening-system.git
 
-Create a virtual environment:
+cd ai-resume-screening-system
+Create virtual environment:
 python -m venv .venv
 .venv\Scripts\activate
 
-Install dependencies:
+install dependancies :
 pip install -r requirements.txt
-
 
 ---
 
 ## Run the Application
-streamlit run app.py
 
-Open in browser:
-http://localhost:8501
+### Run Backend (FastAPI)
+
+---
+
+## Run the Application
+
+### Run Backend (FastAPI)
+
+---
+
+## Run the Application
+
+### Run Backend (FastAPI)
+uvicorn backend.main:app --reload
+### Run Frontend (Streamlit)
+streamlit run app.py
 
 ---
 
 ## Project Structure
-├── app.py
-├── requirements.txt
-├── README.md
-├── data/
+
+---
+
+├── backend/
+│ └── main.py
 ├── src/
 │ ├── embedding.py
 │ ├── similarity.py
@@ -85,23 +170,20 @@ http://localhost:8501
 │ ├── explainer.py
 │ ├── vector_store.py
 │ └── database.py
+├── data/
+├── app.py
+├── requirements.txt
+└── README.md
 
----
-
-## Notes
-
-- The `.env` file is excluded for security reasons  
-- The FAISS index is currently in-memory and resets on restart  
-- Do not upload real resumes containing sensitive information  
 
 ---
 
 ## Use Cases
 
-- Resume filtering and ranking  
+- Resume screening and ranking  
 - Candidate shortlisting  
+- AI-assisted recruitment  
 - Semantic document search  
-- AI-assisted recruitment workflows  
 
 ---
 
