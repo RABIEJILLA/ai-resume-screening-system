@@ -47,7 +47,7 @@ def cleanup_old_resumes():
     today = datetime.now().strftime("%Y-%m-%d")
 
     c.execute(
-        "DELETE FROM resumes WHERE date != ?",
+        "DELETE FROM resumes WHERE date < ?",
         (today,)
     )
 
